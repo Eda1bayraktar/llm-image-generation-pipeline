@@ -1,0 +1,8 @@
+pandas
+requests
+python-dotenv
+tqdm
+json5
+Pillow
+matplotlib
+numpy

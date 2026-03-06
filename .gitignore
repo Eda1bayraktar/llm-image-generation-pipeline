@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.png
+*.csv
+output/
+
+
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
