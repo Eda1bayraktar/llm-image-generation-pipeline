@@ -31,14 +31,8 @@ llm_benchmarking/
 │   └── persona_info.py
 ├── outputs/
 │   ├── comparison tables/
-│   │   └── edited_tables/
-│   │       └── original tables/
-│   │              ├── Günaydın/
-│   │              ├── IKEA/
-│   │              ├── Lancôme/
-│   │              ├── Lindt/
-│   │              ├── Loewe/
-│   │              └── Zadig & Voltaire/
+│   │   ├── edited_tables/
+│   │   └── original tables/          ← on Google Drive (see below)
 │   └── images/
 │       ├── edited/editing_prompts/example/
 │       └── original_generation/
@@ -95,6 +89,11 @@ The public version uses the following brands ,picked randomly, as inputs:
 - Zadig & Voltaire
 
 ---
+## Example Outputs
+
+Full comparison table PDFs are available here:
+[View Output PDFs on Google Drive](https://drive.google.com/drive/folders/1_pqdQLt8vkNhHJJrkhekiCycKDWha-eF?usp=drive_link)
+
 
 ## Setup & Installation
 
